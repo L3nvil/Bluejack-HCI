@@ -1,9 +1,9 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/pages/index.html" },
-    { "source": "/about", "destination": "/pages/about.html" },
-    { "source": "/products", "destination": "/pages/products.html" },
-    { "source": "/register", "destination": "/pages/register.html" },
-    { "source": "/location", "destination": "/pages/location.html" }
+    { "source": "/about.html", "destination": "/pages/about.html" },
+    { "source": "/products.html", "destination": "/pages/products.html" },
+    { "source": "/register.html", "destination": "/pages/register.html" },
+    { "source": "/location.html", "destination": "/pages/location.html" }
   ]
 }
