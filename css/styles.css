@@ -34,7 +34,7 @@ header {
     /* SaddleBrown */
     color: white;
     padding: 1rem 0;
-    position: sticky;
+    position: relative;
     top: 0;
     z-index: 100;
 }
@@ -80,7 +80,7 @@ header nav ul li a.active {
 
 .hero h2 {
     font-size: 2.5rem;
-    margin-bottom: 1rem;
+    margin: 1rem;
 }
 
 .hero p {
@@ -140,7 +140,7 @@ section h2::after {
 .product-card img {
     width: 100%;
     height: 250px;
-    object-fit: cover;
+    object-fit: fill;
 }
 
 .product-card h3 {
@@ -505,7 +505,7 @@ footer .social-links a:hover {
 .team-member img {
     width: 100%;
     height: 260px;
-    object-fit: cover;
+    object-fit: fill;
     border-bottom: 1px solid #eee;
 }
 
