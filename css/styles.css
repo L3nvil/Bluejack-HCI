@@ -1,4 +1,6 @@
 /* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +8,7 @@
 }
 
 body {
-    font-family: 'Georgia', serif;
+    font-family: 'Hanken Grotesk';
     line-height: 1.6;
     color: #333;
     background-color: #fff8f0;
@@ -46,6 +48,7 @@ header .container {
 }
 
 header h1 {
+    font-family: 'Dancing Script';
     font-size: 2.5rem;
     letter-spacing: 1px;
 }
