@@ -1,6 +1,7 @@
 /* Responsive Design - Mobile First Approach */
 
 /* Mobile Styles (default) */
+
 header h1 {
     font-size: 2rem;
 }
@@ -35,7 +36,7 @@ header nav ul li a {
 }
 
 .product-card img {
-    height: 200px;
+    height: 250px;
 }
 
 .product-card h3 {
