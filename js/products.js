@@ -1,4 +1,3 @@
-// Product data
 const products = [
     {
         id: 1,
@@ -74,17 +73,14 @@ const products = [
     }
 ];
 
-// DOM Elements
 const productsGrid = document.getElementById('products-grid');
 const filterButtons = document.querySelectorAll('.filter-btn');
 
-// Initialize
 document.addEventListener('DOMContentLoaded', () => {
     displayProducts(products);
     setupFilterButtons();
 });
 
-// Display products in the grid
 function displayProducts(productsToDisplay) {
     productsGrid.innerHTML = '';
 
@@ -106,15 +102,12 @@ function displayProducts(productsToDisplay) {
     });
 }
 
-// Setup filter buttons
 function setupFilterButtons() {
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-            // Update active button
             filterButtons.forEach(btn => btn.classList.remove('active'));
             button.classList.add('active');
 
-            // Filter products
             const category = button.getAttribute('data-category');
             let filteredProducts;
 

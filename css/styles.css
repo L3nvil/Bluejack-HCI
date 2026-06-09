@@ -1,4 +1,3 @@
-/* Global Styles */
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
@@ -30,10 +29,8 @@ body {
     color: #ffecde;
 }
 
-/* Header Styles */
 header {
     background-color: #8B4513;
-    /* SaddleBrown */
     color: white;
     padding: 1rem 0;
     position: relative;
@@ -49,14 +46,18 @@ header .container {
 
 header h1 {
     font-family: 'Dancing Script';
-    font-size: 2.5rem;
+    font-size: 2rem;
     letter-spacing: 1px;
 }
 
 header nav ul {
     display: flex;
     list-style: none;
-    gap: 2rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
 }
 
 header nav ul li a {
@@ -64,30 +65,29 @@ header nav ul li a {
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s;
+    font-size: 1.1rem;
 }
 
 header nav ul li a:hover,
 header nav ul li a.active {
     color: #FFD700;
-    /* Gold */
 }
 
-/* Hero Section */
 .hero {
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
         url('../images/hero-bg.jpg') center/cover no-repeat;
     color: white;
     text-align: center;
-    padding: 6rem 0;
+    padding: 4rem 0;
 }
 
 .hero h2 {
-    font-size: 2.5rem;
+    font-size: 2rem;
     margin: 1rem;
 }
 
 .hero p {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
     margin-bottom: 2rem;
 }
 
@@ -108,12 +108,12 @@ header nav ul li a.active {
     transform: translateY(-3px);
 }
 
-/* Section Headings */
 section h2 {
     text-align: center;
     margin: 3rem 0 2rem;
     color: #fa7f28;
     position: relative;
+    font-size: 1.75rem;
 }
 
 section h2::after {
@@ -125,7 +125,6 @@ section h2::after {
     margin: 0.5rem auto 0;
 }
 
-/* Products Grid */
 .products-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -148,42 +147,46 @@ section h2::after {
 
 .product-card h3 {
     margin: 1.5rem;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     color: #8B4513;
 }
 
 .product-card p {
     margin: 0 1.5rem 1rem;
+    font-size: 0.95rem;
     color: #666;
 }
 
 .product-card .price {
     display: block;
     margin: 0 1.5rem 1.5rem;
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: bold;
     color: #D2691E;
-    /* Chocolate */
 }
 
-/* Filters */
 .filters {
     display: flex;
-    justify-content: center;
-    gap: 1rem;
-    margin: 1rem 2rem;
-    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.8rem;
+    width: 100% !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin: 1rem auto 3rem !important;
 }
 
 .filter-btn {
     background: none;
     border: 2px solid #8B4513;
     color: #8B4513;
-    padding: 0.5rem 1.5rem;
     border-radius: 5px;
     cursor: pointer;
     transition: all 0.3s;
     font-weight: bold;
+    width: auto;
+    max-width: 200px;
+    padding: 0.4rem 1rem;
 }
 
 .filter-btn:hover,
@@ -192,7 +195,6 @@ section h2::after {
     color: white;
 }
 
-/* Footer */
 footer {
     background-color: #8B4513;
     color: white;
@@ -217,7 +219,6 @@ footer .social-links a:hover {
     color: #FFD700;
 }
 
-/* Register Form Styles */
 .register-form {
     background-color: #fff8f0;
     padding: 2.5rem;
@@ -301,20 +302,6 @@ footer .social-links a:hover {
     min-height: 1.5rem;
 }
 
-/* Responsive adjustments for register form */
-@media screen and (max-width: 768px) {
-    .register-form {
-        margin: 1.5rem 0;
-        padding: 2rem;
-    }
-
-    .register-form .gender-options {
-        flex-direction: column;
-        gap: 0.5rem;
-    }
-}
-
-/* Location Page Styles */
 .locations-container {
     background-color: #fff8f0;
     border-radius: 15px;
@@ -388,7 +375,6 @@ footer .social-links a:hover {
     font-size: 0.95rem;
 }
 
-/* About Page Styles */
 .history {
     border-radius: 10px;
     padding: 2rem;
@@ -521,22 +507,4 @@ footer .social-links a:hover {
     color: #666;
     line-height: 1.5;
     padding: 0 1.5rem 1.5rem;
-}
-
-/* Responsive adjustments for about page */
-@media screen and (max-width: 768px) {
-    .vision-mission {
-        flex-direction: column;
-    }
-
-    .history,
-    .vision-mission,
-    .team {
-        margin: 1.5rem 0;
-        padding: 1.5rem;
-    }
-
-    .timeline-item {
-        padding: 1.2rem;
-    }
 }
